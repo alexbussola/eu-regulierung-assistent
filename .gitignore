@@ -11,3 +11,6 @@ __pycache__/
 
 # Temporäre Dateien von macOS
 .DS_Store
+
+# Zerlegte Texte (werden von texte_zerlegen.py neu erstellt)
+daten/abschnitte.json
