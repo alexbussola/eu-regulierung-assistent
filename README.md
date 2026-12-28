@@ -7,7 +7,7 @@ Ein KI-Assistent, der Fragen zum EU AI Act und zu DORA (Digital Operational Resi
 ## Geplante Schritte
 
 - [x] Einrichtung und Repository
-- [ ] PDFs laden und nach Artikeln zerlegen
+- [x] PDFs laden und nach Artikeln zerlegen
 - [ ] Lokale Suche
 - [ ] Anbindung an Claude
 - [ ] Weboberfläche
