@@ -1,0 +1,10 @@
+# Einstellungen für die Weboberfläche (keine geheimen Daten)
+
+[server]
+# Nur auf dem eigenen Rechner erreichbar. Sonst könnten andere im selben WLAN
+# Fragen stellen und damit API-Guthaben verbrauchen.
+address = "localhost"
+
+[browser]
+# Keine Nutzungsstatistik an Streamlit senden
+gatherUsageStats = false

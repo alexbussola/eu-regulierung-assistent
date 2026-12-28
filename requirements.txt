@@ -3,3 +3,4 @@ numpy==2.5.3
 sentence-transformers==6.3.0
 anthropic==2.25.0
 python-dotenv==1.2.5
+streamlit==1.69.0

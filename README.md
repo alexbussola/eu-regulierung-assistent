@@ -10,7 +10,7 @@ Ein KI-Assistent, der Fragen zum EU AI Act und zu DORA (Digital Operational Resi
 - [x] PDFs laden und nach Artikeln zerlegen
 - [x] Lokale Suche
 - [x] Anbindung an Claude
-- [ ] Weboberfläche
+- [x] Weboberfläche
 - [ ] Testfragen und Auswertung
 - [ ] Ausführliche README (Deutsch und Englisch)
 
