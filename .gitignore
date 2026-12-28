@@ -17,3 +17,7 @@ daten/abschnitte.json
 
 # Embeddings (werden von suche.py neu berechnet)
 daten/embeddings.npy
+
+# Von Streamlit angelegte Hilfsdateien für KI-Werkzeuge, nur lokal gültig
+.agents/
+.claude/
