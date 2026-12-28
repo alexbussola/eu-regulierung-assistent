@@ -1,0 +1,42 @@
+[
+  {
+    "frage": "Welche Pflichten hat eine Bank bei einem schweren IT-Vorfall?",
+    "erwartet": "DORA, Artikel 19"
+  },
+  {
+    "frage": "Wer trägt in einer Bank die Verantwortung für IT-Risiken?",
+    "erwartet": "DORA, Artikel 5"
+  },
+  {
+    "frage": "Wie oft muss eine Bank ihre wichtigen IT-Systeme testen?",
+    "erwartet": "DORA, Artikel 24"
+  },
+  {
+    "frage": "Nach welchen Kriterien wird ein IT-Vorfall eingestuft?",
+    "erwartet": "DORA, Artikel 18"
+  },
+  {
+    "frage": "Was muss im Vertrag mit einem Cloud-Anbieter stehen?",
+    "erwartet": "DORA, Artikel 30"
+  },
+  {
+    "frage": "Darf ein Arbeitgeber die Gefühle seiner Mitarbeiter mit KI auswerten?",
+    "erwartet": "AI Act, Artikel 5"
+  },
+  {
+    "frage": "Ist eine KI zur Prüfung der Kreditwürdigkeit ein Hochrisiko-System?",
+    "erwartet": "AI Act, Anhang III"
+  },
+  {
+    "frage": "Müssen Menschen erfahren, dass sie mit einem Chatbot sprechen?",
+    "erwartet": "AI Act, Artikel 50"
+  },
+  {
+    "frage": "Was muss ein Unternehmen beachten, das ein Hochrisiko-KI-System einsetzt?",
+    "erwartet": "AI Act, Artikel 26"
+  },
+  {
+    "frage": "Wie hoch sind die Strafen bei Verstößen gegen den AI Act?",
+    "erwartet": "AI Act, Artikel 99"
+  }
+]

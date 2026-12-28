@@ -1,0 +1,42 @@
+[
+  {
+    "frage": "Welche Erleichterungen gelten für kleine Finanzunternehmen beim IT-Risikomanagement?",
+    "erwartet": "DORA, Artikel 16"
+  },
+  {
+    "frage": "Wie muss eine Bank ihre Daten sichern?",
+    "erwartet": "DORA, Artikel 12"
+  },
+  {
+    "frage": "Wer darf Penetrationstests bei einer Bank durchführen?",
+    "erwartet": "DORA, Artikel 27"
+  },
+  {
+    "frage": "Dürfen Banken Informationen über Hackerangriffe untereinander austauschen?",
+    "erwartet": "DORA, Artikel 45"
+  },
+  {
+    "frage": "Welche Strafen drohen bei Verstößen gegen DORA?",
+    "erwartet": "DORA, Artikel 50"
+  },
+  {
+    "frage": "Müssen Mitarbeiter im Umgang mit KI geschult werden?",
+    "erwartet": "AI Act, Artikel 4"
+  },
+  {
+    "frage": "Wie lange müssen Unterlagen zu einem Hochrisiko-KI-System aufbewahrt werden?",
+    "erwartet": "AI Act, Artikel 18"
+  },
+  {
+    "frage": "Muss ein Mensch eine Hochrisiko-KI stoppen können?",
+    "erwartet": "AI Act, Artikel 14"
+  },
+  {
+    "frage": "Was ist ein KI-System?",
+    "erwartet": "AI Act, Artikel 3"
+  },
+  {
+    "frage": "Wo kann ich mich beschweren, wenn eine KI gegen das Gesetz verstößt?",
+    "erwartet": "AI Act, Artikel 85"
+  }
+]
