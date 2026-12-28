@@ -1,0 +1,13 @@
+# Geheime Schlüssel gehören nie auf GitHub
+.env
+.env.*
+# Ausnahme: die Vorlage ohne echten Schlüssel darf hinein
+!.env.example
+.streamlit/secrets.toml
+
+# Virtuelle Umgebung (wird mit requirements.txt neu erstellt)
+.venv/
+__pycache__/
+
+# Temporäre Dateien von macOS
+.DS_Store
