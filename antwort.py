@@ -12,9 +12,8 @@ import sys
 
 import anthropic
 from dotenv import load_dotenv
-from sentence_transformers import SentenceTransformer
 
-from suche import MODELL_NAME, abschnitte_laden, embeddings_laden, suchen
+from suche import index_laden, suchen
 
 # Liest den API-Schlüssel und den Modellnamen aus der Datei .env.
 load_dotenv()
@@ -71,9 +70,9 @@ def zitierte_quellen(antwort_text, treffer_liste):
     ]
 
 
-def frage_beantworten(frage, such_modell, abschnitte, embeddings):
+def frage_beantworten(frage, index):
     """Der komplette Ablauf: suchen, Claude fragen, Quellen bestimmen."""
-    treffer_liste = suchen(frage, such_modell, abschnitte, embeddings, ANZAHL_ARTIKEL)
+    treffer_liste = suchen(frage, index, ANZAHL_ARTIKEL)
 
     # Der Client findet den Schlüssel selbst in ANTHROPIC_API_KEY.
     client = anthropic.Anthropic()
@@ -84,7 +83,7 @@ def frage_beantworten(frage, such_modell, abschnitte, embeddings):
         system=ANWEISUNG,
         messages=[{
             "role": "user",
-            "content": nachricht_bauen(frage, treffer_liste, abschnitte),
+            "content": nachricht_bauen(frage, treffer_liste, index["abschnitte"]),
         }],
     )
     # Die Antwort kann aus mehreren Blöcken bestehen, wir brauchen nur den Text.
@@ -118,10 +117,7 @@ def main():
         return
     frage = sys.argv[1]
 
-    such_modell = SentenceTransformer(MODELL_NAME)
-    abschnitte = abschnitte_laden()
-    embeddings = embeddings_laden(such_modell, abschnitte)
-    ergebnis = frage_beantworten(frage, such_modell, abschnitte, embeddings)
+    ergebnis = frage_beantworten(frage, index_laden())
 
     print(f"\nFrage: {frage}\n\n{ergebnis['text']}\n")
     print("Verwendete Quellen:")

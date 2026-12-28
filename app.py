@@ -10,10 +10,9 @@ import os
 
 import anthropic
 import streamlit as st
-from sentence_transformers import SentenceTransformer
 
 from antwort import CLAUDE_MODELL, frage_beantworten, ganzer_artikel
-from suche import MODELL_NAME, abschnitte_laden, embeddings_laden
+from suche import index_laden
 
 BEISPIELE = [
     "Welche Pflichten hat eine Bank bei einem schweren IT-Vorfall?",
@@ -26,10 +25,7 @@ BEISPIELE = [
 # sich das Ergebnis, damit das Suchmodell nur einmal geladen wird.
 @st.cache_resource(show_spinner="Suchmodell wird geladen ...")
 def suche_vorbereiten():
-    such_modell = SentenceTransformer(MODELL_NAME)
-    abschnitte = abschnitte_laden()
-    embeddings = embeddings_laden(such_modell, abschnitte)
-    return such_modell, abschnitte, embeddings
+    return index_laden()
 
 
 def beispiel_uebernehmen(text):
@@ -76,7 +72,7 @@ if not os.getenv("ANTHROPIC_API_KEY"):
     st.error("Kein API-Schlüssel gefunden. Bitte in der Datei .env eintragen.")
     st.stop()
 
-such_modell, abschnitte, embeddings = suche_vorbereiten()
+index = suche_vorbereiten()
 
 st.caption("Beispiele zum Anklicken:")
 for beispiel in BEISPIELE:
@@ -90,8 +86,8 @@ with st.form("frage_formular"):
 if abgeschickt and frage.strip():
     try:
         with st.spinner("Artikel werden gesucht und ausgewertet ..."):
-            ergebnis = frage_beantworten(frage, such_modell, abschnitte, embeddings)
-        ergebnis_anzeigen(ergebnis, abschnitte)
+            ergebnis = frage_beantworten(frage, index)
+        ergebnis_anzeigen(ergebnis, index["abschnitte"])
     except anthropic.AuthenticationError:
         st.error("Der API-Schlüssel ist ungültig oder abgelaufen. Bitte die .env prüfen.")
     except anthropic.APIError as fehler:
