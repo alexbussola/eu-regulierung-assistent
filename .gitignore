@@ -14,3 +14,6 @@ __pycache__/
 
 # Zerlegte Texte (werden von texte_zerlegen.py neu erstellt)
 daten/abschnitte.json
+
+# Embeddings (werden von suche.py neu berechnet)
+daten/embeddings.npy
